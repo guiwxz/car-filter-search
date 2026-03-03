@@ -1,0 +1,27 @@
+{
+  "name": "filtroexpert",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build",
+    "dev:all": "concurrently \"npm run dev\" \"npm run web:dev\""
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@fastify/static": "^7.0.4",
+    "@perplexity-ai/perplexity_ai": "^0.20.0",
+    "dotenv": "^17.3.1",
+    "fastify": "^4.28.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "concurrently": "^8.2.2",
+    "pino-pretty": "^13.1.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
